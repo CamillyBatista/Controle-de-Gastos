@@ -1,0 +1,85 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f6f8;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+input{
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    cursor:pointer;
+}
+form{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+form{
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+div {
+    list-style: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    background-color: rgb(30, 84, 88);
+}
+
+p{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+select{
+
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+option{
+    background-color: white;
+    padding: 10px;
+    font-family: arial, sans-serif;
+    cursor: pointer;
+}
+
+
+button{
+    background-color: #e74c3c;
+
+}
+button:hover{
+    background-color: #c0392b;
+}

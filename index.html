@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contole de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Controle de Gastos</h1>
+        <form>
+       <input id="valor" type="number" placeholder="Digite o valor do gasto" />
+       <select id="categoria">
+            <option value="Alimentacao">Alimentação</option>
+            <option value="Lazer">Lazer</option>
+            <option value="Agua">Agua/luz</option>
+            <option value="Internet">Internet</option>
+            <option value="Aluguel">Aluguel</option>
+            <option value="Combustivel">Combustivel</option>
+            <option value="Outros">Outros</option>
+            <option value="Total">Total</option>
+
+       </select>
+       <button type="button" onclick="AdicionarGasto()" >AdicionarGasto</button>
+    </form>
+    <div>
+        <p id="Alimentacao"> Alimentação: 0,00£ </p>
+        <p id="Lazer"> Lazer: 0,00£ </p>
+        <p id="Agua"> Agua/Luz: 0,00£</p>
+        <p id="Internet"> Internet: 0,00£ </p>
+        <p id="Aluguel"> Aluguel: 0,00£ </p>
+        <p id="Combustivel"> Combustivel: 0,00£ </p>
+        <p id="Outros"> Outros: 0,00£ </p>
+        <p id="Total"> Total: 0,00£ </p>
+    </div>
+    </main>
+
+</body>
+</html>
